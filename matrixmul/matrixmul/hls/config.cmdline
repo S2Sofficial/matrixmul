@@ -1,0 +1,3 @@
+relativeroot=N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul
+original_argv=--mode hls --csim --config N:\Swaroop_Ka_kachra\Xilinx\VITIS_HLS\matrixmul\hls_config.cfg --work_dir matrixmul 
+

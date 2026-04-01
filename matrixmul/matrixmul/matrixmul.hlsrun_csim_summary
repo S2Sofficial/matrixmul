@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "N:/Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\matrixmul\\matrixmul.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/01/26 13:23:14",
+ "timestampMillis": "1775029994296",
+ "buildStep": {
+  "cmdId": "45955976-f6d8-4860-a05b-30b72f6f3892",
+  "name": "vitis-run",
+  "logFile": "N:/Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\matrixmul\\logs\\matrixmul.steps.log",
+  "commandLine": "N:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config N:\\Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\hls_config.cfg --work_dir matrixmul ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "N:\\Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\hls_config.cfg",
+   "--work_dir",
+   "matrixmul"
+  ],
+  "iniFiles": [],
+  "cwd": "N:\\Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/01/26 13:23:14",
+ "timestampMillis": "1775029994298",
+ "status": {
+  "cmdId": "45955976-f6d8-4860-a05b-30b72f6f3892",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/01/26 13:23:22",
+ "timestampMillis": "1775030002658",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "N:/Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\matrixmul.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/01/26 13:23:22",
+ "timestampMillis": "1775030002659",
+ "buildStep": {
+  "cmdId": "36ce0ff6-2910-421c-bfe6-d3743976bdec",
+  "name": "",
+  "logFile": "N:/Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul\\matrixmul\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "N:\\Swaroop_Ka_kachra\\Xilinx\\VITIS_HLS\\matrixmul"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/01/26 13:23:22",
+ "timestampMillis": "1775030002660",
+ "status": {
+  "cmdId": "36ce0ff6-2910-421c-bfe6-d3743976bdec",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/01/26 13:23:29",
+ "timestampMillis": "1775030009533",
+ "status": {
+  "cmdId": "36ce0ff6-2910-421c-bfe6-d3743976bdec",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/01/26 13:23:29",
+ "timestampMillis": "1775030009655",
+ "status": {
+  "cmdId": "45955976-f6d8-4860-a05b-30b72f6f3892",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/01/26 13:23:29",
+ "timestampMillis": "1775030009656",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/01/26 13:23:29",
+ "timestampMillis": "1775030009657",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

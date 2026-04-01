@@ -1,0 +1,2 @@
+XILINX_VITIS=N:/Xilinx/2025.1/Vitis
+cmdline: 'N:\Xilinx\2025.1\Vitis\bin\xcd.bat' -p 59702 -t afcff9d8-2d9f-11f1-bc8e-d4939049dff2

@@ -1,0 +1,46 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul 
+INFO: [HLS 200-2176] Writing Vitis IDE component file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=matmul.cpp' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matmul.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=matmul_tb.cpp' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matmul_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a100tcsg324-1' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../matmul_tb.cpp in debug mode
+   Compiling ../../../../matmul.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../matmul.cpp:1:
+In file included from N:/Xilinx/2025.1/Vitis/include/ap_int.h:10:
+In file included from N:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from N:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from N:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from N:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from N:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from N:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+N:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+N:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Initializing matrices...
+Comparing results...
+✅ TEST PASSED
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 4 seconds. Total elapsed time: 24.248 seconds; peak allocated memory: 145.293 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 32s

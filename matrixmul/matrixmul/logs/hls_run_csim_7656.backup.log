@@ -1,0 +1,24 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul 
+INFO: [HLS 200-2176] Writing Vitis IDE component file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=matrixmul.cpp' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=matmul_tb.cpp' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding test bench file 'N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matmul_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a100tcsg324-1' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1465] Applying config ini 'csim.code_analyzer=1' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file N:/Swaroop_Ka_kachra/Xilinx/VITIS_HLS/matrixmul/matrixmul/vitis-comp.json
+INFO: [SIM 211-200] Executing Code Analyzer instead of classic HLS C simulation
+slxcmd:0:0: error: No top-level hardware function has been defined
+ERROR: [SIM 211-200] Code Analyzer execution failed. Consider running the classic C simulation instead by disabling the hls.csim.code_analyzer option in the config file.
+ERROR: Problem running csim: child process exited abnormally
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 3 seconds. Total elapsed time: 8.076 seconds; peak allocated memory: 145.375 MB.
